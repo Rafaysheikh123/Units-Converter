@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    text-align: center;
+    
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+    
+    background: #F4F4F4;
+}
+
+.hd{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    
+    background: #38BDF8;
+    padding: 75px;
+ 
+}
+
+button,input {
+    width: 100px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+input{
+    border: 2px solid ;
+    background: #38BDF8;
+    height :70px;
+    color: white;
+    font-weight: bold;
+    font-size: xxx-large;
+    text-align: center;
+}
+
+button{
+    height :40px;
+    border: 0px;
+    background-color:white;
+
+
+}
+
+#heading{
+    font-size: 30px;
+}
+
+
+.units{
+    display: flex;
+    flex-direction: column;
+
+    
+}
+
+.len,.vol,.mas{
+    margin:20px;
+    background-color: white;
+    padding: 50px 100px;
+}
+
+h3{
+    color: #5A537B;
+
+}
+
+#length,#volume,#mass{
+  color: #353535;
+
+}
